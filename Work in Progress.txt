@@ -1,0 +1,46 @@
+Need to scale in an easy way that promotes focus on the task, not the game
+
+IMPLEMENTATION:
+GUI:
+Timer
+Scale of project (window size and everything relative)
+Pixel art guy (MC)
+- Skin colors
+- Hair colors
+- Eye colors
+Monsters (variable) can take inspiration from Megabonk
+Equipment
+- Armor
+- Sword
+- Helmet?
+- Shield?
+- Bow?
+- Upgrade materials/exp
+Dungeon roof and walls
+Attack animation for monster and MC (can be just 1 or 2 extra frames, doesn't need to move)
+Walk animation for MC
+Idle animations
+Torches on dungeon wall animation
+Shop interior
+Shopkeeper
+Shop menu
+Dungeon completion screen (success and fail/incomplete)
+Blacksmith
+Upgrade screen
+
+GAME:
+Upgrading equipment
+Buying and selling items/equipment
+Equipping items
+Inventory
+Dungeon loop
+Boss monster at the end of the loop?
+If you die in a dungeon, you get carried out and repeatedly attempt a weaker dungeon until the timer is done.
+
+TASKS:
+Basic timer running
+Timer pause and stop
+Task input for timer
+Task list
+Task importance (Low/Med/High)
+Maybe possibly a tracker for mouse activity that pauses the timer if someone doesn't move the mouse
